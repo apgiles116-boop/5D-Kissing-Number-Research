@@ -664,3 +664,14 @@ satisfies **E>1/64**, and the linear coherence excess
 **[AUDIT CORRECTION]** The existing universal 21-line quartic bound P>1/58 (2026-10-29) is stronger than the subsequently reported P>1/64; do not regress to 1/64 as the best known internal certificate.
 
 **[OPEN]** No Type-E exclusion. C, D, generic e>=27 and non-isolated branches remain open; sparse e=23/24 classifications still assume delta(G)>=1. Global proved range **40<=tau_5<=44**.
+
+
+## Type E alternative matching — signed four-cross SOS (2026-11-21)
+
+**[PROVED EXACTLY — algebraic branch lemma, conditional Type-E application]** For either alternative F3 perfect matching, the unique zero-deep and double-deep core pairings are disjoint. The double-deep pairing forces its two core midpoints to have **negative** inner product. In the branch where the four remaining singleton core pairings all have positive projective defect, an explicit exact SOS identity gives
+
+`T < A_C/sqrt(2)`,
+
+where `T` is the sum of positive projected-correlation defects plus sign-sensitive midpoint leakage on those four pairings (and the double pairing if active) and `A_C` is their four-midpoint energy. The exact residual includes a strictly positive multiple of the double-deep midpoint anti-correlation. This improves the unconstrained five-edge spectral coefficient `(sqrt(17)-1)/4` to `1/sqrt(2)` in **this branch**. Under the separately retained conditional harmonic cap `A<0.567`, it implies `T<0.405`. Other possible positive-defect support subsets are not covered, and **Type E is not excluded**. Global conservative bound remains `40<=tau_5<=44`.
+
+[Proof and strict SOS formula](research/tau5_typeE_alt_matching_double_sign_SOS_2026-11-21.md) · [Exact symbolic/incidence verifier](research/tau5_typeE_alt_matching_double_sign_SOS_2026-11-21_verify.py).
