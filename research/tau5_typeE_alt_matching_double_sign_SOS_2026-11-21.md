@@ -12,9 +12,9 @@ The ten F3 deep edges are
 
 For the double-deep 34 block, the two negative deep contacts occupy opposite corners of its 2x2 endpoint Walsh matrix, while the other two contacts are safe. The established signed-Walsh argument proves
 
-[
+\[
 B_{34}:=m_3\cdot m_4<0.
-]
+\]
 
 This strict sign, not merely the existence of five possible exceptions, is essential below.
 
@@ -22,40 +22,40 @@ This strict sign, not merely the existence of five possible exceptions, is essen
 
 Write the four matched-edge endpoints as `m_i ± z_i`, with `m_i·z_i=0`, and let `A_C=sum_i ||m_i||^2`. On any positive-projective-defect pairing `ij`, define
 
-[
+\[
 d_{ij}=|z_i\cdot z_j|-\frac12>0,\qquad
 \ell_{ij}=|m_i\cdot z_j+s_{ij}z_i\cdot m_j|,\quad
 s_{ij}=\mathrm{sgn}(z_i\cdot z_j).
-]
+\]
 
 The two corresponding endpoint kissing inequalities give the nonnegative slack
 
-[
+\[
 \epsilon_{ij}=-m_i\cdot m_j-d_{ij}-\ell_{ij}\ge0.
-]
+\]
 
 **Hypothesis for this branch:** all four singleton blocks 13,14,23,24 have positive projective defect. The double-deep block 34 may have either positive or zero projective defect. Define `t_ij=d_ij+ell_ij` for the four positive singleton blocks, and define `t_34=d_34+ell_34` if 34 has positive defect, or `t_34=0` otherwise. Put `T=sum_{ij in {13,14,23,24,34}} t_ij` and `epsilon_ij=-m_i·m_j-t_ij`. The four singleton slacks are nonnegative. The 34 slack is also nonnegative: by the endpoint inequality when active, and by `-B_34>0` when inactive.
 
 Now introduce the four midpoint averages/differences
 
-[
+\[
 p=\frac{m_1+m_2}{2},\quad
 a=\frac{m_1-m_2}{2},\quad
 q=\frac{m_3+m_4}{2},\quad
 b=\frac{m_3-m_4}{2}.
-]
+\]
 
 Exact polarization yields
 
-[
+\[
 A_C=2(\|p\|^2+\|a\|^2+\|q\|^2+\|b\|^2),\qquad
 \sum_{ij\in E}m_i\cdot m_j=4p\cdot q+\|q\|^2-\|b\|^2,
-]
+\]
 where `E={13,14,23,24,34}`, and `B_34=||q||^2-||b||^2<0`.
 
 **[PROVED EXACTLY: signed four-cross SOS]**
 
-[
+\[
 \boxed{
 \frac{A_C}{\sqrt 2}-T
 =\sum_{ij\in E}\epsilon_{ij}
@@ -63,13 +63,13 @@ where `E={13,14,23,24,34}`, and `B_34=||q||^2-||b||^2<0`.
 +\sqrt2\,\|a\|^2
 +(\sqrt2-1)(-B_{34}).
 }
-]
+\]
 
 Every term on the right is nonnegative, and the final one is **strictly positive** because 34 is double-deep. Consequently,
 
-[
+\[
 \boxed{T<A_C/\sqrt2.}
-]
+\]
 
 The strict inequality controls *both* positive raw projective defect and the sign-sensitive mixed leakage of the four singleton pairings (plus the double block if active). It applies when all four singleton pairings have positive defect, **not** automatically to arbitrary subsets of the four. There is no assumption about D5 labeling, core coplanarity, or the 20-line Q rank.
 
@@ -81,9 +81,9 @@ Under just the retained conservative Type-E midpoint ceiling `A_C<=A<=383/504`, 
 
 If the separately retained isolated-center harmonic/mass certificate `A<=0.5669250570...` is adopted (with its original hypotheses and proof-audit status), then
 
-[
+\[
 T<0.5669250571/\sqrt2<0.400877.
-]
+\]
 
 For a fully rational, deliberately weaker comparison, `A<567/1000` and `1/sqrt2<5/7` imply `T<81/200=0.405`, already stronger than `0.441401` *in this four-singleton-active alternative-matching branch*. The inequality is a **branch-specific constraint**, not an improved universal raw-defect cap, and it is still compatible with the retained Type-E energy resources.
 
