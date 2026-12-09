@@ -675,3 +675,15 @@ satisfies **E>1/64**, and the linear coherence excess
 where `T` is the sum of positive projected-correlation defects plus sign-sensitive midpoint leakage on those four pairings (and the double pairing if active) and `A_C` is their four-midpoint energy. The exact residual includes a strictly positive multiple of the double-deep midpoint anti-correlation. This improves the unconstrained five-edge spectral coefficient `(sqrt(17)-1)/4` to `1/sqrt(2)` in **this branch**. Under the separately retained conditional harmonic cap `A<0.567`, it implies `T<0.405`. Other possible positive-defect support subsets are not covered, and **Type E is not excluded**. Global conservative bound remains `40<=tau_5<=44`.
 
 [Proof and strict SOS formula](research/tau5_typeE_alt_matching_double_sign_SOS_2026-11-21.md) · [Exact symbolic/incidence verifier](research/tau5_typeE_alt_matching_double_sign_SOS_2026-11-21_verify.py).
+
+
+## D5 support-energy anisotropy identity (2026-12-08)
+
+**[PROVED EXACTLY — weighted D5 algebra; CONDITIONAL Type-E use.]** For the full twenty-line D5 alignment with midpoint energies a_{ij}^{+/-}, put p_{ij}=a_{ij}^+ + a_{ij}^-, A=sum p_{ij}, and d_i=sum_{j != i} p_{ij}. The trace-free five-dimensional projected-frame variance has the exact sum-of-squares form
+
+\[
+V=\frac14\sum_i(d_i-2A/5)^2
+ +\frac12\sum_{i<j}(a_{ij}^+-a_{ij}^-)^2.
+\]
+
+This makes coordinate-support degree imbalance and +/- sign-pair energy imbalance separately visible. It is **equivalent to**, not stronger than, the established weighted-D5 Q-frame formula; the full D5 labeling needed to apply it to general Type E **has not been proved**. The identity does not identify Q-kernel nullity with Type-E exceptional pairings, force a positive universal variance floor, or exclude Type E. Audit-ready [derivation](research/tau5_D5_support_energy_variance_2026-12-08.md) and [dependency-free 20-variable rational verifier](research/verify_tau5_D5_support_energy_variance_2026_12_08.py). **Global proved range unchanged: 40 <= tau_5 <= 44.**
